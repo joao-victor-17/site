@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login – JotaG Chuteiras</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header>
+    <h1>JotaG Chuteiras - Login</h1>
+    <nav id="menu" class="links">
+      <a class="marsha" href="../index.html">Voltar para a página inicial</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="login-grid">
+      <section class="centro">
+        <h2>Login</h2>
+        <form id="formLogin">
+          <label for="inputLogin">E-mail:</label>
+          <input type="email" id="inputLogin" name="email" required placeholder="Digite seu e-mail" maxlength="50">
+
+          <label for="inputSenha">Senha:</label>
+          <input type="password" id="inputSenha" name="senha" required placeholder="Digite sua senha" maxlength="30"
+            minlength="8">
+
+          <p><a class="urso" href="../EsqueciAsenha/EsqueciAsenha.html">Esqueceu sua senha?</a></p>
+
+          <button class="botao escuro" type="button" onclick="validarLogin()">Entrar</button>
+        </form>
+      </section>
+
+      <article class="cartao">
+        <img src="../assets/Logo_jotag.png" width="150" height="150" alt="Logo JotaG Chuteiras">
+        <h2>Não possui uma conta?</h2>
+        <p>Se você ainda não possui uma conta, clique no botão abaixo para se cadastrar e aproveitar todos os benefícios
+          que oferecemos.</p>
+        <p><a class="botao" href="../Cadastro/cadastro.html">Cadastrar</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 JotaG Chuteiras. Todos os direitos reservados.</p>
+  </footer>
+  <script src="login.js"></script>
+</body>
+
+</html>
